@@ -3,95 +3,63 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact | Northstar Studio</title>
+    <meta name="theme-color" content="#f8f5f1" />
+    <meta name="description" content="Preview the customizable contact page included in the Graham Studios business website template." />
+    <title>Contact Page Template | Graham Studios</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="topbar">
       <div class="container navbar">
-        <a href="index.html" class="brand">
-          <span class="brand-mark">N</span>
-          <span>Northstar Studio</span>
-        </a>
+        <a href="index.html" class="brand" aria-label="Graham Studios template home"><span class="brand-mark">G</span><span>Graham<span class="brand-light"> Studios</span></span></a>
         <nav class="nav-links" aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="services.html">Services</a>
-          <a href="contact.html">Contact</a>
+          <a href="index.html">Home</a><a href="template.html">Template</a><a href="demo.html">Demo</a><a href="features.html">Features</a><a href="contact.html" aria-current="page">Contact</a>
         </nav>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Open navigation"
-          aria-expanded="false"
-          data-menu-toggle
-        >
-          <span></span><span></span><span></span>
-        </button>
-        <a class="nav-btn" href="contact.html">Book a Call</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+        <a class="nav-btn" href="features.html">Template features <span aria-hidden="true">&rarr;</span></a>
       </div>
     </header>
 
     <main>
       <section class="page-hero">
-        <div class="container reveal">
-          <span class="eyebrow">Let’s Talk</span>
-          <h1>Tell us what you're building next.</h1>
-          <p class="lead">
-            We’d love to learn more about your goals and the kind of momentum
-            you want to create.
-          </p>
+        <div class="container page-hero-inner reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Contact page example</span>
+          <h1>A contact page,<br /><em>ready for your details.</em></h1>
+          <p class="lead">This sample layout shows one way to invite enquiries. Replace the demo copy, add your real contact details and connect a form service before publishing.</p>
         </div>
       </section>
 
       <section class="section">
         <div class="container contact-grid">
-          <div class="contact-card reveal">
-            <h3>Start a conversation</h3>
-            <p class="contact-copy">
-              Share a few details about your organization, goals, and timeline.
-              We’ll follow up with a thoughtful next step.
-            </p>
-            <ul class="meta-list">
-              <li>Strategy and roadmap conversations</li>
-              <li>Brand and web project planning</li>
-              <li>Custom partnership options</li>
-            </ul>
-          </div>
-
+          <aside class="contact-aside reveal">
+            <span class="contact-aside-mark">&#10038;</span>
+            <span class="service-kicker">SAMPLE CONTACT CONTENT</span>
+            <h2>Make the next step clear.</h2>
+            <p>Use this space for a short welcome, your business contact information and the kinds of enquiries you want to receive.</p>
+            <div class="contact-aside-bottom">
+              <a href="mailto:grahamkeith288@gmail.com" aria-label="Email Graham">grahamkeith288@gmail.com</a>
+              <a href="https://github.com/keithgraham-dev" target="_blank" rel="noopener noreferrer" aria-label="Graham's GitHub profile">GitHub profile</a>
+            </div>
+          </aside>
           <div class="form-card reveal">
-            <form data-contact-form>
+            <form data-contact-form data-endpoint="" method="post">
               <div class="input-row">
-                <input
-                  type="text"
-                  placeholder="Your name"
-                  aria-label="Your name"
-                  required
-                />
-                <input
-                  type="email"
-                  placeholder="Your email"
-                  aria-label="Your email"
-                  required
-                />
+                <label>Your name<input type="text" placeholder="Jane Smith" name="name" autocomplete="name" required /></label>
+                <label>Email address<input type="email" placeholder="jane@company.com" name="email" autocomplete="email" required /></label>
               </div>
-              <input
-                type="text"
-                placeholder="Company or project"
-                aria-label="Company or project"
-              />
-              <textarea
-                placeholder="Tell us a little about your goals..."
-                aria-label="Project details"
-                required
-              ></textarea>
-              <button class="submit-btn" type="submit">Send Inquiry</button>
-              <p
-                class="form-status"
-                role="status"
-                aria-live="polite"
-                data-form-status
-              ></p>
+              <label>Business or project<input type="text" placeholder="Your company or project" name="company" autocomplete="organization" /></label>
+              <label>What can we help with?
+                <select name="project-type">
+                  <option value="">Choose an enquiry type</option>
+                  <option>Product or service question</option>
+                  <option>Request a quote</option>
+                  <option>General enquiry</option>
+                  <option>Something else</option>
+                </select>
+              </label>
+              <label>Your message<textarea placeholder="Add a short prompt to help visitors get started..." name="message" required></textarea></label>
+              <button class="submit-btn" type="submit" disabled>Send message <span aria-hidden="true">&rarr;</span></button>
+              <p class="form-status" role="status" aria-live="polite" data-form-status>Demo form preview. Connect a form endpoint before publishing.</p>
             </form>
           </div>
         </div>
@@ -99,17 +67,17 @@
     </main>
 
     <footer class="footer">
-      <div class="container footer-row">
-        <div class="brand">
-          <span class="brand-mark">N</span>
-          <span>Northstar Studio</span>
-        </div>
-        <div>
-          © <span id="year"></span> Northstar Studio. All rights reserved.
+      <div class="container footer-main">
+        <div class="footer-about"><a href="index.html" class="brand"><span class="brand-mark">G</span><span>Graham<span class="brand-light"> Studios</span></span></a><p>Business website template. Replace the sample content with your own.</p></div>
+        <div class="footer-links"><span class="footer-label">TEMPLATE</span><a href="template.html">Template guide</a><a href="demo.html">Demo pages</a><a href="features.html">Features</a></div>
+        <div class="footer-links">
+          <span class="footer-label">REACH GRAHAM</span>
+          <a href="mailto:grahamkeith288@gmail.com">grahamkeith288@gmail.com</a>
+          <a href="https://github.com/keithgraham-dev" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&nearr;</span></a>
         </div>
       </div>
+      <div class="container footer-bottom"><span>&copy; <span id="year"></span> Graham Studios</span><span>Template preview. Customize before publishing.</span><a href="index.html">Back to home &uarr;</a></div>
     </footer>
-
     <script src="script.js"></script>
   </body>
 </html>
